@@ -11,26 +11,31 @@ Abilities
 Gameplay Effects
 Gameplay Tags
 Attribute Sets
-🟦 Combat System
 
+🟦 Combat System
 Magic Combat
 Enemy AI
 Health & Mana
 Damage Calculations
-🟨 RPG Progression
 
+🟨 RPG Progression
 Experience System
 Leveling
 Attribute Growth
 Ability Unlocks
-🟪 UI System
 
+
+🟪 UI System
 Health Bars
 Mana Bars
 XP Tracking
 Ability UI
+
+
 🛠 Engine Version
 Unreal Engine 5.3
+
+
 📂 Project Structure
 Content/
 ├── Aura/
@@ -41,18 +46,23 @@ Content/
 │   ├── UI
 │   ├── AI
 │   └── Maps
+
 🚀 Getting Started
 Clone the repository
 Open the project using UE 5.3
 Allow shaders to compile
 Press Play
+
+
 ⚠ Known Issues
 🟨 First-time asset loading may freeze the editor while:
 
 Compiling shaders
 Building Derived Data Cache
 Loading skeletal meshes
+
 📚 Course Reference
+
 Based on:
 
 Unreal Engine 5 - Gameplay Ability System - Top Down RPG
