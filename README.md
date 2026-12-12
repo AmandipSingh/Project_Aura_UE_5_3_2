@@ -1,9 +1,9 @@
 # 🎮 Aura RPG
 
-https://img.shields.io/badge/Unreal%20Engine-5.3-blue
-https://img.shields.io/badge/Gameplay%20Ability%20System-Implemented-green
-https://img.shields.io/badge/Status-In%20Development-orange
-https://img.shields.io/badge/Platform-Windows-lightgrey
+![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-5.3-blue)
+![Gameplay Ability System](https://img.shields.io/badge/Gameplay%20Ability%20System-Implemented-green)
+![Status](https://img.shields.io/badge/Status-In%20Development-orange)
+![Platform](https://img.shields.io/badge/Platform-Windows-lightgrey)
 
 ## 🟢 Overview
 
